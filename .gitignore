@@ -10,4 +10,4 @@ wheels/
 .venv
 
 # Game related files
-game_stat.jsonl
+game_state.jsonl
